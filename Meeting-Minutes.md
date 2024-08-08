@@ -3,5 +3,5 @@
 We are currently working on the documentation:
 Ben - Bug Report + Feature Request Templates
 Tom - License
-Lara- Description
+Lara - Description
 Alex - Task list
