@@ -6,3 +6,13 @@ We have four relations in our database.
 
 
 Though we have four relations in the database, we only have 3 different sets of endpoints
+
+# Folder Structure
+
+## Controllers
+
+## Routes
+
+## DB
+
+## Migrations
