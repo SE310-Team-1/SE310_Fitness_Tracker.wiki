@@ -46,4 +46,5 @@ Old endpoint (above)
 New endpoint (above)
 
 
-The refactor helped us out a lot in A2, since it simplified the process of connecting the frontend to the backend, which was one of the main tasks that we were aiming to complete. Furthermore, it made it easier to make changes to the kinds of data we were storing in each entity, which was very useful when we were making changed to the things we wanted to display in the frontend.
+
+In general, the refactor helped us out a lot in A2, since it simplified the process of connecting the frontend to the backend, which was one of the main tasks that we were aiming to complete. Furthermore, it made it easier to make changes to the kinds of data we were storing in each entity, which was very useful when we were making changed to the things we wanted to display in the frontend.
