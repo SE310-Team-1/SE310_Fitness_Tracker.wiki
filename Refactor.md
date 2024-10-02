@@ -36,3 +36,7 @@ Furthermore, the changes to only use ID to fetch an entity from the backend made
 
 For example, with the old endpoints, if we wanted to remove the sets field, it would completely break the fetching logic. With the new endpoint, there would be no issues since we only use IDs to identify entities.
 
+
+![image](https://github.com/user-attachments/assets/e86db126-d821-491b-84df-d8b130753eea)
+
+
