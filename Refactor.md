@@ -6,10 +6,12 @@ Before, entities were uniquely identified using different fields such as the dat
 An example of the change can be seen below:
 
 ![image](https://github.com/user-attachments/assets/53dbcc2c-a755-4873-a184-b4cf2b027fe9)
-Old endpoints for exercises
+
+Old endpoints for exercises (above)
 
 ![image](https://github.com/user-attachments/assets/f7880cc2-b28f-41e6-9b3a-01c5f685537e)
-New endpoints for exercises
+
+New endpoints for exercises (above)
 
 ## How this improves maintainability
 This refactor greatly improves maintainability since if we wanted to change the kinds of data being passed to the backend, we no longer have to keep changing the endpoints anymore. Instead, we can keep all endpoints the same and only change the request body. This is a lot easier to do since 
