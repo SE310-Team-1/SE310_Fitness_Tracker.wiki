@@ -47,36 +47,42 @@ Accepted requests:
 * **GET**: Gets all routines 
     * No request body needed
     * Returns all the routines that were created by the user as an array of objects.
-* **POST**: Create a new routine with *no exercises*
+* **POST**: Create a new routine with *no exercises* associated. To add exercises, view the exercise endpoints below.
     * Request body should be a JSON object with the fields: `name, muscles, date`
     * Returns an object containing the routine id
 
 <br />
 
 
-### `http://localhost:4000/transaction/page/:pagenumber`
+### `http://localhost:4001/routine/:id`
 
 **`REQUIRES VERIFICATION`**
 
 Path Parameters: 
-* **pagenumber**: The page of transactions you want
+* **id**: The id of the routine that you want
 
 Accepted requests:
-* **GET**: Gets the (**pagenumber** * 10)th to (**pagenumber** * 10) + 10th transactions, from newest to oldest transaction. In other words, it fetches transaction in chunks of 10. The amount of transactions to get at a time can be changed in `backend/src/services/transactionService.js`
+* **GET**: Gets a specific routine
     * No request body needed
-    * Returns a `result` object which is an array of fields: `id, amount, title, description, created_at`
+    * Returns the routine with the id that was passed in. If the routine does not exist, a 404 is returned.
+* **DELETE**: Deletes a specific routine
+    * No request body needed
+    * Deletes the routine with the id that was passed in. If the routine does not exist, a 404 is returned.
+* **PUT**: Updates a specific routine
+    * Request body should be a JSON object with the fields: `name, muscles, date`
+    * Updates the routine with the id that was passed in using the JSON object fields. If the routine does not exist, a 404 is returned.
 
 <br />
 
-### `http://localhost:4000/transaction/:transactionID`
+### `http://localhost:4001/routine/:id/exercises`
 
 **`REQUIRES VERIFICATION`**
 
 Path Parameters: 
-* **transactionID**: The ID of the transaction you want to delete. Remember that you can get a transaction's ID from the array returned by certain endpoints after a GET request.
+* **id**: The id of the routine that you want
 
 Accepted requests:
-* **DELETE**: Deletes the transaction associated with the user that has the transaction ID specified. This will update the balance accordingly
-    * No request body needed.
-    * Returns an object with no relevant fields.
+* **GET**: Gets the exercise ids of all exercises associated with the routine id that was passed in.
+    * No request body needed
+    * Returns an array of exercise ids. If the routine does not exist, a 404 is returned.
 
