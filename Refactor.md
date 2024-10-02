@@ -28,7 +28,7 @@ After the refactor, if I want to change the data being sent when creating an exe
 ![image](https://github.com/user-attachments/assets/0bbf4df9-63c9-4b40-a51b-cd044c2a6300)
 
 
-This means that it is a lot easier to make changes to the kinds of data that each entity has. This helped us out a lot in A2, since some of the new functionality required extra data being stored in each entity.
+This means that it is a lot easier to make changes to the kinds of data that each entity has. 
 
 
 Furthermore, the changes to only use ID to fetch an entity from the backend made it a lot easier for us to do endpoint calls in the frontend. This is because, rather than having to pass multiple bits of information to the backend to fetch an exercise, we only need the ID. This also means that if future changes require removing certain fields from an entity, we can be sure that it won't affect the fetching logic since only the ID field is used.
@@ -44,3 +44,6 @@ Old endpoint (above)
 ![image](https://github.com/user-attachments/assets/a20a798a-b3bc-4c67-9f76-903ebe42968c)
 
 New endpoint (above)
+
+
+The refactor helped us out a lot in A2, since it simplified the process of connecting the frontend to the backend, which was one of the main tasks that we were aiming to complete. Furthermore, it made it easier to make changes to the kinds of data we were storing in each entity, which was very useful when we were making changed to the things we wanted to display in the frontend.
