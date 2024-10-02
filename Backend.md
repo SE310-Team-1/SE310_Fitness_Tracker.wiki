@@ -47,7 +47,7 @@ Accepted requests:
 * **GET**: Gets all routines 
     * No request body needed
     * Returns all the routines that were created by the user as an array of objects.
-* **POST**: Create a new routine with *no exercises* associated. To add exercises, view the exercise endpoints below.
+* **POST**: Create a new routine with **no exercises** associated. To add exercises, view the exercise endpoints below.
     * Request body should be a JSON object with the fields: `name, muscles, date`
     * Returns an object containing the routine id
 
@@ -97,7 +97,7 @@ Accepted requests:
 * **GET**: Gets all exercises 
     * No request body needed
     * Returns all the exercises that were created by the user as an array of objects.
-* **POST**: Create a new exercise that is associated with the routine whose *routine_id* you passed in. It is very important that the routine_id is passed in when creating an exercise.
-    * Request body should be a JSON object with the fields: `name, reps, setsGoal, weight *routine_id*`
+* **POST**: Create a new exercise that is associated with the routine whose **routine_id** you passed in. It is very important that the routine_id is passed in when creating an exercise. This is how you add exercises to routines.
+    * Request body should be a JSON object with the fields: `name, reps, setsGoal, weight routine_id`
     * Returns an object containing the exercise id
 
