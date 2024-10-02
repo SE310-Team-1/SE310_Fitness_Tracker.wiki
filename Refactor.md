@@ -27,3 +27,6 @@ Now, if I want to change the data being sent when creating an exercise, I wouldn
 
 ![image](https://github.com/user-attachments/assets/0bbf4df9-63c9-4b40-a51b-cd044c2a6300)
 
+
+This means that it is a lot easier to make changes to the kinds of data that each entity has.
+
