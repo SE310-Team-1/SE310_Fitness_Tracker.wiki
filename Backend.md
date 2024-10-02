@@ -113,11 +113,80 @@ Path Parameters:
 Accepted requests:
 * **GET**: Gets a specific exercise
     * No request body needed
-    * Returns the exercise with the id that was passed in. If the routine does not exist, a 404 is returned.
+    * Returns the exercise with the id that was passed in. If the exercise does not exist, a 404 is returned.
 * **DELETE**: Deletes a specific exercise
     * No request body needed
-    * Deletes the exercise with the id that was passed in. If the routine does not exist, a 404 is returned.
+    * Deletes the exercise with the id that was passed in. If the exercise does not exist, a 404 is returned.
 * **PATCH**: Updates a specific exercise
     * Request body should be a JSON object with the fields: `name, reps, setsGoal, weight routine_id`
-    * Updates the exercise with the id that was passed in using the JSON object fields. If the routine does not exist, a 404 is returned.
+    * Updates the exercise with the id that was passed in using the JSON object fields. If the exercise does not exist, a 404 is returned.
 
+
+## Workout Endpoints
+
+### `http://localhost:4001/workout`
+
+**`REQUIRES VERIFICATION`**
+
+Accepted requests:
+* **GET**: Gets all workouts 
+    * No request body needed
+    * Returns all the workouts that were created by the user as an array of objects.
+* **POST**: Create a new workout, with **no exercises** associated with it.
+    * Request body should be a JSON object with the fields: `date, score`
+    * Returns an object containing the workout id
+
+<br />
+
+### `http://localhost:4001/workout/:id`
+
+**`REQUIRES VERIFICATION`**
+
+Path Parameters: 
+* **id**: The id of the workout that you are dealing with
+
+Accepted requests:
+* **GET**: Gets a specific workout
+    * No request body needed
+    * Returns the workout with the id that was passed in. If the workout does not exist, a 404 is returned.
+* **DELETE**: Deletes a specific workout
+    * No request body needed
+    * Deletes the workout with the id that was passed in. If the workout does not exist, a 404 is returned.
+* **PUT**: Updates a specific workout
+    * Request body should be a JSON object with the fields: `date, score`
+    * Updates the workout with the id that was passed in using the JSON object fields. If the workout does not exist, a 404 is returned.
+
+<br />
+
+### `http://localhost:4001/workout/:id/exercises`
+
+**`REQUIRES VERIFICATION`**
+
+Path Parameters: 
+* **id**: The id of the workout that you are dealing with
+
+Accepted requests:
+* **GET**: Gets all exercises associated with a workout 
+    * No request body needed
+    * Returns an array of exercises. If the workout does not exist, a 404 is returned.
+* **DELETE**: Deletes all exercises associated with a workout
+    * No request body needed
+    * Deletes the exercises associated with the workout with the id that was passed in. If the workout does not exist, a 404 is returned.
+* **POST**: Adds a list of exercises to a workout
+    * Request body should be a JSON object with an array of : `exercise_id, sets_completed`
+    * Adds the exercises and sets completed to the workout with the id that was passed in using the JSON object fields. If the workout does not exist, a 404 is returned.
+
+<br />
+
+### `http://localhost:4001/workout/:id/exercises/:exerciseId`
+
+**`REQUIRES VERIFICATION`**
+
+Path Parameters: 
+* **id**: The id of the workout that you are dealing with
+* **exerciseId**: The id of the exercise in the workout that you are dealing with
+
+Accepted requests:
+* **PUT**: Edits the exercise in the workout, mainly used to change the number of sets completed.
+    * Request body should be a JSON object with the fields: `sets_completed`
+    * Updates the exercise in the workout with the id that was passed in using the JSON object fields. If the workout/exercise does not exist, a 404 is returned.
