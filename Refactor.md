@@ -34,5 +34,5 @@ This means that it is a lot easier to make changes to the kinds of data that eac
 Furthermore, the changes to only use ID to fetch an entity from the backend made it a lot easier for us to do endpoint calls in the frontend. This is because, rather than having to pass multiple bits of information to the backend to fetch an exercise, we only need the ID. This also means that if future changes require removing certain fields from an entity, we can be sure that it won't affect the fetching logic since the ID field will never be removed.
 
 
-For example, with the old endpoints, if we wanted to remove
+For example, with the old endpoints, if we wanted to remove the name field, it would completely break the fetching logic. With the new endpoint, there would be no issues since we only use IDs to identify entities.
 
