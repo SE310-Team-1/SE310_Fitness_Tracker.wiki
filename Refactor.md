@@ -38,9 +38,7 @@ For example, with the old endpoints, if we wanted to remove the sets field, it w
 
 
 ![image](https://github.com/user-attachments/assets/e86db126-d821-491b-84df-d8b130753eea)
-
 Old endpoint (above)
 
 ![image](https://github.com/user-attachments/assets/a20a798a-b3bc-4c67-9f76-903ebe42968c)
-
 New endpoint (above)
