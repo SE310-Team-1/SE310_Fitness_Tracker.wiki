@@ -23,7 +23,7 @@ For example, if I wanted to change the data being sent when creating an exercise
 to include new path parameters.
 
 
-Now, if I want to change the data being sent when creating an exercise, I wouldn't have to change the endpoint at all since the data is passed within the request body:
+After the refactor, if I want to change the data being sent when creating an exercise, I wouldn't have to change the endpoint at all since the data is passed within the request body:
 
 ![image](https://github.com/user-attachments/assets/0bbf4df9-63c9-4b40-a51b-cd044c2a6300)
 
