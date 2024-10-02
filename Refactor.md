@@ -1,7 +1,7 @@
 ## What was refactored:
-We changed the endpoints used in the backend so that data isn't being passed around in path parameters anymore. Instead, a majority of any data being sent to the backend is now passed within the request body as JSON data.
+The main thing we changed the endpoints used in the backend. We made it so data isn't being passed around in path parameters anymore. Instead, a majority of any data being sent to the backend is now passed within the request body as JSON data.
 
-Before, entities were uniquely identified using different fields such as the date_created for workouts. However, we decided to create an ID field for all entities stored in the database (i.e. exercises, routines, workouts, etc.) to make it much easier to fetch a specific entity.  This means that the only data that is passed to the backend as a path parameter is the entitity ID, better following RESTful principles. 
+Before, entities were uniquely identified using different fields such as the date_created for workouts. So, another change we made in the refactor is creating an ID field for all entities stored in the database (i.e. exercises, routines, workouts, etc.) to make it much easier to fetch a specific entity.  This means that the only data that is passed to the backend as a path parameter is the entitity ID, better following RESTful principles. 
 
 An example of the change can be seen below:
 
