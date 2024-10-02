@@ -28,7 +28,7 @@ Now, if I want to change the data being sent when creating an exercise, I wouldn
 ![image](https://github.com/user-attachments/assets/0bbf4df9-63c9-4b40-a51b-cd044c2a6300)
 
 
-This means that it is a lot easier to make changes to the kinds of data that each entity has.
+This means that it is a lot easier to make changes to the kinds of data that each entity has. This helped us out a lot in A2, since some of the new functionality required extra data being stored in each entity.
 
 
 Furthermore, the changes to only use ID to fetch an entity from the backend made it a lot easier for us to do endpoint calls in the frontend. This is because, rather than having to pass multiple bits of information to the backend to fetch an exercise, I only need the ID.
