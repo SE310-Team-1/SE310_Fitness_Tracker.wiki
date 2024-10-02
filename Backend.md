@@ -59,7 +59,7 @@ Accepted requests:
 **`REQUIRES VERIFICATION`**
 
 Path Parameters: 
-* **id**: The id of the routine that you want
+* **id**: The id of the routine that you are dealing with
 
 Accepted requests:
 * **GET**: Gets a specific routine
@@ -79,7 +79,7 @@ Accepted requests:
 **`REQUIRES VERIFICATION`**
 
 Path Parameters: 
-* **id**: The id of the routine that you want
+* **id**: The id of the routine that you are dealing with
 
 Accepted requests:
 * **GET**: Gets the exercise ids of all exercises associated with the routine id that was passed in.
@@ -100,4 +100,24 @@ Accepted requests:
 * **POST**: Create a new exercise that is associated with the routine whose **routine_id** you passed in. It is very important that the routine_id is passed in when creating an exercise. This is how you add exercises to routines.
     * Request body should be a JSON object with the fields: `name, reps, setsGoal, weight routine_id`
     * Returns an object containing the exercise id
+
+<br />
+
+### `http://localhost:4001/exercise/:id`
+
+**`REQUIRES VERIFICATION`**
+
+Path Parameters: 
+* **id**: The id of the exercise that you are dealing with
+
+Accepted requests:
+* **GET**: Gets a specific exercise
+    * No request body needed
+    * Returns the exercise with the id that was passed in. If the routine does not exist, a 404 is returned.
+* **DELETE**: Deletes a specific exercise
+    * No request body needed
+    * Deletes the exercise with the id that was passed in. If the routine does not exist, a 404 is returned.
+* **PATCH**: Updates a specific exercise
+    * Request body should be a JSON object with the fields: `name, reps, setsGoal, weight routine_id`
+    * Updates the exercise with the id that was passed in using the JSON object fields. If the routine does not exist, a 404 is returned.
 
