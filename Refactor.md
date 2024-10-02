@@ -16,4 +16,11 @@ New endpoints for exercises (above)
 ## How this improves maintainability
 This refactor greatly improves maintainability since if we wanted to change the kinds of data being passed to the backend, we no longer have to keep changing the endpoints anymore. Instead, we can keep all endpoints the same and only change the request body. 
 
-For example, if I wanted to change the data being sent when creating an exercise, I would have to edit:
+For example, if I wanted to change the data being sent when creating an exercise with the old endpoints, I would have to edit:
+
+![image](https://github.com/user-attachments/assets/6fa307a5-8f45-4b8f-9fcb-d25fb175c9d4)
+
+to include new path parameters.
+
+
+Now, if I want to change the data being sent when creating an exercise, I wouldn't have to change these endpoints at all
