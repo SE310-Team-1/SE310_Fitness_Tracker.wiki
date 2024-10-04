@@ -12,3 +12,5 @@ Developers:
 Developers:
 - Yutaka - Taks07
 - Charles - clen678
+- Randy - rday239
+- 
