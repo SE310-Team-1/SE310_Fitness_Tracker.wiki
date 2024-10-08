@@ -126,13 +126,16 @@ Accepted requests:
 
 ### `http://localhost:4001/workout`
 
+Query Parameters: 
+* **date**: The date the workouts were done
+
 **`REQUIRES VERIFICATION`**
 
 Accepted requests:
-* **GET**: Gets all workouts 
+* **GET**: Gets all workouts (optionally, only those on a certain date)
     * No request body needed
-    * Returns all the workouts that were created by the user as an array of objects.
-* **POST**: Create a new workout, with **no exercises** associated with it.
+    * Returns all the workouts that were created by the user as an array of objects. If date query parameter is used, only workouts done on the given date is returned.
+* **POST**: Create a new workout, with **no exercises** associated with it. Date query parameter has no effect.
     * Request body should be a JSON object with the fields: `date, score`
     * Returns an object containing the workout id
 
