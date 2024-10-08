@@ -11,6 +11,19 @@ Developers:
 ### Assignment 2
 Developers:
 - Yutaka - Taks07
+  - Small tweaks to backend
+  - Connected the backend to frontend for exercises, routines, and workouts
+  - Some documentation stuff (README, wiki, etc.)
+  - Styling the login/signup page
 - Charles - clen678
+  - Implemented light mode
+  - Set up the routes
+  - Log out button
 - Randy - rday239
-- 
+  - Whole workout history tab
+- Teaghan - neve572
+  - Refactoring the backend to use ids, and not pass data in path parameters
+- Ewan - ewang2003
+  - Connected the graph to the backend
+- Liam - LiamB94
+  - Created achievements tab (+ light mode version)
