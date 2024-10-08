@@ -11,8 +11,7 @@ Developers:
 ### Assignment 2
 Developers:
 - Yutaka - Taks07
-  - Small tweaks to backend
-  - Connected the backend to frontend for exercises, routines, and workouts
+  - Connected the backend to frontend for exercises, routines, and workouts (including small tweaks to backend)
   - Some documentation stuff (README, wiki, etc.)
   - Styling the login/signup page
 - Charles - clen678
