@@ -17,6 +17,7 @@ Developers:
 - Charles - clen678
   - Implemented light mode
   - Set up the routes
+  - Set up login/signup functionality
   - Log out button
 - Randy - rday239
   - Whole workout history tab
