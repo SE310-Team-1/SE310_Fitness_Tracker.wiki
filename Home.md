@@ -23,6 +23,7 @@ Developers:
   - Whole workout history tab
 - Teaghan - neve572
   - Refactoring the backend to use ids, and not pass data in path parameters
+  - Set up database
 - Ewan - ewang2003
   - Connected the graph to the backend
 - Liam - LiamB94
