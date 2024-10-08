@@ -26,4 +26,5 @@ Developers:
 - Ewan - ewang2003
   - Connected the graph to the backend
 - Liam - LiamB94
-  - Created achievements tab (+ light mode version)
+  - Created achievements tab 
+  - Made light mode version of achievements tab
